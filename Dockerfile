@@ -5,7 +5,7 @@
 # linking), caches compiled dependencies in their own layer via cargo-chef, and
 # ships the result on distroless/static.
 
-FROM --platform=$BUILDPLATFORM lukemathwalker/cargo-chef:0.1.78-rust-slim AS chef
+FROM --platform=$BUILDPLATFORM lukemathwalker/cargo-chef:0.1.79-rust-slim AS chef
 WORKDIR /app
 
 # Produce a dependency-only recipe; it only changes when Cargo.toml/Cargo.lock do.
